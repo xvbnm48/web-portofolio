@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M Fariz Wisnu Prananda | Backend Software Engineer</title>
+  <meta name="description" content="M Fariz Wisnu Prananda is a Backend Software Engineer based in Jakarta, Indonesia, building Go microservices, real-time messaging, and dispatch systems.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <script>
+    // Apply saved or system theme before first paint to prevent a light/dark flash.
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="M Fariz Wisnu Prananda, back to top">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">M Fariz Wisnu Prananda</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="#systems">Systems</a>
+        <a href="#experience">Experience</a>
+        <a href="#stack">Stack</a>
+        <a href="#github">GitHub</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="btn-utility"
+          id="theme-toggle"
+          aria-label="Switch color theme"
+          aria-pressed="false"
+        >
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span id="theme-toggle-label">Dark</span>
+        </button>
+
+        <button
+          type="button"
+          class="btn-utility mobile-menu-btn"
+          id="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-backdrop" id="mobile-nav-backdrop" hidden></div>
+  <nav
+    class="mobile-nav-drawer"
+    id="mobile-nav-drawer"
+    aria-label="Mobile navigation"
+    hidden
+  >
+    <div class="mobile-nav-header">
+      <span class="mono-label">Navigation</span>
+      <button type="button" class="btn-utility" id="mobile-menu-close">Close</button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="#systems">01 Systems</a></li>
+      <li><a href="#experience">02 Experience</a></li>
+      <li><a href="#stack">03 Stack</a></li>
+      <li><a href="#github">04 GitHub</a></li>
+      <li><a href="#background">05 Background</a></li>
+      <li><a href="#contact">06 Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-main">
+          <h1 id="hero-title">M Fariz Wisnu Prananda</h1>
+          <p class="hero-role">Backend Software Engineer based in Jakarta, Indonesia.</p>
+          <p class="hero-lead">
+            I design and build Go backend services, real-time messaging pipelines, and internal dispatch infrastructure at BlueBird Group. My day-to-day focus is reliable service architecture, Redis and PubSub messaging, relational data integrity, and thorough automated testing.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#systems">Read selected systems</a>
+            <a class="btn-secondary" href="mailto:muhamadfarizwisnuprananda@gmail.com">Email Fariz</a>
+            <a class="btn-link" href="https://github.com/xvbnm48" target="_blank" rel="noopener noreferrer">GitHub profile</a>
+          </div>
+        </div>
+
+        <aside class="dossier-panel" aria-label="Engineer summary">
+          <p class="dossier-title mono-label">Engineering Dossier</p>
+          <dl class="dossier-list">
+            <div class="dossier-row">
+              <dt>Current Role</dt>
+              <dd>Software Engineer, BlueBird Group</dd>
+            </div>
+            <div class="dossier-row">
+              <dt>Primary Stack</dt>
+              <dd>Go, PostgreSQL, MySQL, Redis, PubSub, GCP</dd>
+            </div>
+            <div class="dossier-row">
+              <dt>Location</dt>
+              <dd>Jakarta, Indonesia</dd>
+            </div>
+            <div class="dossier-row">
+              <dt>Education</dt>
+              <dd>Computer Engineering, Sriwijaya State Polytechnic</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="systems" aria-labelledby="systems-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <span class="section-index mono-label" aria-hidden="true">01</span>
+            <h2 id="systems-heading">Selected Systems</h2>
+          </div>
+          <p class="section-intro">
+            Production backend services designed, developed, and maintained at BlueBird Group.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter systems by domain">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All systems (4)</button>
+          <button type="button" class="filter-btn" data-filter="messaging" aria-pressed="false">Messaging (1)</button>
+          <button type="button" class="filter-btn" data-filter="operations" aria-pressed="false">Operations (2)</button>
+          <button type="button" class="filter-btn" data-filter="finance" aria-pressed="false">Finance (1)</button>
+        </div>
+        <p class="sr-only" id="systems-status" aria-live="polite">Showing 4 of 4 systems.</p>
+
+        <article class="featured-system" data-system-item data-domain="messaging">
+          <div class="featured-copy">
+            <div class="system-meta">
+              <span class="mono-label">Flagship Service</span>
+              <span class="meta-sep" aria-hidden="true">/</span>
+              <span class="mono-label">BlueBird Group</span>
+            </div>
+            <h3>MyBluebird Real-Time Chat Service</h3>
+            <p>
+              Designed and developed the backend chat service powering in-app messaging for MyBluebird, an application downloaded by over 1 million users. Built as a Go microservice using Redis and PubSub to coordinate low-latency message delivery across connected clients.
+            </p>
+            <dl class="system-facts">
+              <div>
+                <dt>Scope</dt>
+                <dd>Architecture design, service implementation, microservice integration</dd>
+              </div>
+              <div>
+                <dt>Stack</dt>
+                <dd class="mono-inline">Go, Redis, PubSub, Microservices</dd>
+              </div>
+            </dl>
+          </div>
+
+          <figure class="diagram-frame">
+            <svg
+              class="arch-diagram"
+              viewBox="0 0 460 250"
+              width="460"
+              height="250"
+              role="img"
+              aria-labelledby="diagram-title diagram-desc"
+            >
+              <title id="diagram-title">MyBluebird Chat Service Topology</title>
+              <desc id="diagram-desc">Flow diagram showing MyBluebird mobile clients connecting to the Go Chat Service, which coordinates message fan-out through Redis and PubSub alongside connected microservices.</desc>
+
+              <rect x="20" y="34" width="124" height="58" rx="4" class="diag-box"/>
+              <text x="82" y="59" text-anchor="middle" class="diag-title">MyBluebird App</text>
+              <text x="82" y="77" text-anchor="middle" class="diag-sub">1M+ downloads</text>
+
+              <rect x="180" y="34" width="126" height="58" rx="4" class="diag-box-accent"/>
+              <text x="243" y="59" text-anchor="middle" class="diag-title-accent">Chat Service</text>
+              <text x="243" y="77" text-anchor="middle" class="diag-sub">Golang</text>
+
+              <rect x="342" y="34" width="98" height="58" rx="4" class="diag-box"/>
+              <text x="391" y="59" text-anchor="middle" class="diag-title">Redis</text>
+              <text x="391" y="77" text-anchor="middle" class="diag-sub">State &amp; cache</text>
+
+              <rect x="180" y="152" width="126" height="58" rx="4" class="diag-box"/>
+              <text x="243" y="177" text-anchor="middle" class="diag-title">PubSub</text>
+              <text x="243" y="195" text-anchor="middle" class="diag-sub">Event broker</text>
+
+              <rect x="342" y="152" width="98" height="58" rx="4" class="diag-box"/>
+              <text x="391" y="177" text-anchor="middle" class="diag-title">Services</text>
+              <text x="391" y="195" text-anchor="middle" class="diag-sub">Microservices</text>
+
+              <line x1="144" y1="63" x2="176" y2="63" class="diag-line"/>
+              <polygon points="179,63 171,59 171,67" class="diag-arrow"/>
+
+              <line x1="306" y1="63" x2="338" y2="63" class="diag-line"/>
+              <polygon points="341,63 333,59 333,67" class="diag-arrow"/>
+
+              <line x1="243" y1="92" x2="243" y2="148" class="diag-line"/>
+              <polygon points="243,151 239,143 247,143" class="diag-arrow"/>
+
+              <line x1="306" y1="181" x2="338" y2="181" class="diag-line"/>
+              <polygon points="341,181 333,177 333,185" class="diag-arrow"/>
+
+              <text x="20" y="234" class="diag-caption">SYSTEM TOPOLOGY / MYBLUEBIRD CHAT SERVICE</text>
+            </svg>
+            <figcaption class="diagram-caption">
+              High-level service boundary for the MyBluebird Chat Service (Go, Redis, PubSub, Microservices).
+            </figcaption>
+          </figure>
+        </article>
+
+        <div class="systems-ledger" id="systems-ledger">
+          <article class="ledger-item" data-system-item data-domain="operations">
+            <div class="ledger-head">
+              <span class="mono-label">Operations / Dispatch</span>
+              <h3>WebConfig Dispatch Service</h3>
+            </div>
+            <p>
+              Designed, developed, and implemented WebConfig, a shared configuration service used across all engineering teams to support BlueBird Group's dispatch process.
+            </p>
+            <p class="ledger-stack mono-inline">Shared Internal Service · Dispatch Workflow</p>
+          </article>
+
+          <article class="ledger-item" data-system-item data-domain="finance">
+            <div class="ledger-head">
+              <span class="mono-label">Finance / Driver App</span>
+              <h3>CashWithdraw Service</h3>
+            </div>
+            <p>
+              Designed, developed, and implemented the CashWithdraw backend service supporting driver earnings withdrawals inside the Bluebird Driver App.
+            </p>
+            <p class="ledger-stack mono-inline">Bluebird Driver App · Transaction Service</p>
+          </article>
+
+          <article class="ledger-item" data-system-item data-domain="operations">
+            <div class="ledger-head">
+              <span class="mono-label">Operations / School Transport</span>
+              <h3>BigBird School Bus Service</h3>
+            </div>
+            <p>
+              Improved and extended the BigBird backend service for School Buses, delivering updated service capabilities consumed by the Parent App.
+            </p>
+            <p class="ledger-stack mono-inline">Parent App · Service Improvement</p>
+          </article>
+        </div>
+
+        <div class="state-box" id="systems-empty" hidden>
+          <p class="state-title">No systems match this filter.</p>
+          <button type="button" class="btn-secondary" id="systems-reset">Show all systems</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <span class="section-index mono-label" aria-hidden="true">02</span>
+            <h2 id="experience-heading">Experience</h2>
+          </div>
+          <p class="section-intro">
+            Backend and full-stack software engineering roles from 2021 to present.
+          </p>
+        </div>
+
+        <ol class="experience-list">
+          <li class="experience-item">
+            <div class="experience-meta">
+              <p class="experience-period mono-label">Sep 2022 - Present</p>
+              <p class="experience-company">BlueBird Group</p>
+              <p class="experience-location">Jakarta, Indonesia</p>
+            </div>
+            <div class="experience-body">
+              <h3>Software Engineer</h3>
+              <ul class="bullet-list">
+                <li>Implemented unit testing across backend codebases, raising project test coverage from 0% to 95%.</li>
+                <li>Designed and developed the Chat Service using Go, Redis, PubSub, and microservices for MyBluebird (over 1 million app downloads).</li>
+                <li>Designed, developed, and implemented the CashWithdraw service for the Bluebird Driver App.</li>
+                <li>Designed, developed, and implemented the WebConfig service used across teams for dispatch operations.</li>
+                <li>Improved and expanded the BigBird service for School Buses in the Parent App.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="experience-item">
+            <div class="experience-meta">
+              <p class="experience-period mono-label">Feb 2022 - Aug 2022</p>
+              <p class="experience-company">KodingWorks</p>
+              <p class="experience-location">Semarang, Indonesia (Remote)</p>
+            </div>
+            <div class="experience-body">
+              <h3>Software Engineer Intern</h3>
+              <ul class="bullet-list">
+                <li>Designed and developed REST APIs using Go and the Echo framework.</li>
+                <li>Wrote database migrations to keep schema updates predictable and preserve data integrity.</li>
+                <li>Implemented unit tests for active backend projects.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="experience-item">
+            <div class="experience-meta">
+              <p class="experience-period mono-label">Jun 2021 - Dec 2021</p>
+              <p class="experience-company">Loko IT</p>
+              <p class="experience-location">Palembang, Indonesia</p>
+            </div>
+            <div class="experience-body">
+              <h3>Software Engineer Intern</h3>
+              <ul class="bullet-list">
+                <li>Developed and modernized active web applications using Laravel on the backend and Vue.js on the frontend.</li>
+                <li>Built modular Vue component structures to support repeatable unit testing.</li>
+                <li>Designed and implemented client-side data flow logic and integrated new backend features in Laravel.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="stack" aria-labelledby="stack-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <span class="section-index mono-label" aria-hidden="true">03</span>
+            <h2 id="stack-heading">Technical Stack</h2>
+          </div>
+          <p class="section-intro">
+            Languages, data stores, messaging systems, and tooling used in production and past roles.
+          </p>
+        </div>
+
+        <dl class="spec-matrix">
+          <div class="spec-row">
+            <dt class="mono-label">Languages</dt>
+            <dd>Go, JavaScript, Ruby, C++</dd>
+          </div>
+          <div class="spec-row">
+            <dt class="mono-label">Data &amp; Messaging</dt>
+            <dd>PostgreSQL, MySQL, Redis, PubSub, MQTT</dd>
+          </div>
+          <div class="spec-row">
+            <dt class="mono-label">Cloud &amp; Frameworks</dt>
+            <dd>Google Cloud Platform (GCP), Echo (Go), Laravel, Vue.js, Git</dd>
+          </div>
+          <div class="spec-row">
+            <dt class="mono-label">Engineering Core</dt>
+            <dd>Microservices, automated unit testing, database migrations, data structures and algorithms</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="github" aria-labelledby="github-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <span class="section-index mono-label" aria-hidden="true">04</span>
+            <h2 id="github-heading">GitHub</h2>
+          </div>
+          <p class="section-intro">
+            Public code, Go experiments, and personal repositories are hosted directly on GitHub.
+          </p>
+        </div>
+
+        <div class="github-link-bar">
+          <div class="github-link-copy">
+            <span class="mono-label">Account</span>
+            <p class="github-handle">github.com/xvbnm48</p>
+          </div>
+          <a
+            class="btn-secondary"
+            href="https://github.com/xvbnm48?tab=repositories"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Browse repositories on GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="background" aria-labelledby="background-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <span class="section-index mono-label" aria-hidden="true">05</span>
+            <h2 id="background-heading">Education &amp; Writing</h2>
+          </div>
+        </div>
+
+        <div class="two-col-split">
+          <div class="split-block">
+            <p class="mono-label">Education</p>
+            <h3>Sriwijaya State Polytechnic</h3>
+            <p class="split-sub">Associate Degree of Computer Engineering · 2019 - 2022</p>
+            <p>Graduated with a GPA of 3.38.</p>
+          </div>
+
+          <div class="split-block">
+            <p class="mono-label">Writing &amp; Interests</p>
+            <h3>Technical notes on Medium</h3>
+            <p>
+              I write technical articles on Medium about backend technologies, Go programming patterns, and lessons from day-to-day computer engineering work. Outside engineering, I read comics and enjoy sharing practical notes from systems I work on.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div>
+          <div class="section-heading-group">
+            <span class="section-index mono-label" aria-hidden="true">06</span>
+            <h2 id="contact-heading">Contact</h2>
+          </div>
+          <p class="contact-lead">
+            Reach out for backend engineering roles, Go architecture discussions, or technical collaboration.
+          </p>
+        </div>
+
+        <div class="contact-panel">
+          <div class="contact-row">
+            <span class="mono-label">Email</span>
+            <div class="email-group">
+              <a class="email-link" href="mailto:muhamadfarizwisnuprananda@gmail.com">muhamadfarizwisnuprananda@gmail.com</a>
+              <button type="button" class="btn-secondary" id="copy-email-btn">Copy email</button>
+            </div>
+            <p class="copy-feedback" id="copy-email-status" role="status" aria-live="polite"></p>
+          </div>
+
+          <div class="contact-row">
+            <span class="mono-label">GitHub</span>
+            <a class="contact-value-link" href="https://github.com/xvbnm48" target="_blank" rel="noopener noreferrer">github.com/xvbnm48</a>
+          </div>
+
+          <div class="contact-row">
+            <span class="mono-label">Location</span>
+            <p class="contact-value">Jakarta, Indonesia</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>M Fariz Wisnu Prananda · Backend Software Engineer</p>
+      <a class="btn-link" href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="/main.js" defer></script>
+</body>
+</html>
